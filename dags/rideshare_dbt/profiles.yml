@@ -1,0 +1,14 @@
+rideshare_dbt:
+  outputs:
+    dev:
+      dataset: rideshare_analytics
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      keyfile: /opt/airflow/dags/rideshare-pipeline-proj-e4b532f26eb6.json
+      location: US
+      method: service-account
+      priority: interactive
+      project: rideshare-pipeline-proj
+      threads: 1
+      type: bigquery
+  target: dev

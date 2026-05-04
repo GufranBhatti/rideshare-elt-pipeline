@@ -1,0 +1,22 @@
+# Google Cloud Credentials
+*.json
+rideshare-pipeline-proj-e4b532f26eb6.json
+
+# Environment Variables
+.env
+
+# Python Virtual Environments & Caches
+venv/
+__pycache__/
+*.pyc
+
+# dbt specific
+dbt_packages/
+logs/
+target/
+
+# Airflow specific
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py

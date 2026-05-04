@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: stg_trips
+    description: "Cleaned and casted staging view for rideshare trips."
+    columns:
+      - name: trip_id
+        description: "The primary key for a trip."
+        tests:
+          - unique
+          - not_null
+
+      - name: driver_id
+        description: "The ID of the driver."
+        tests:
+          - not_null
+
+      - name: trip_status
+        description: "Whether the trip was finished or aborted."
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Completed", "Canceled"]
